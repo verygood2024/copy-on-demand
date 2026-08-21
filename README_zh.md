@@ -27,5 +27,3 @@
 - 修改笔记的独立路径时，如果目标路径已有同名文件，会弹出差异确认，选择是否覆盖
 - 修改独立路径后，旧文件进伪回收站而非直接删除
 - 快捷键冲突时在 Obsidian 设置里重新绑定
-
-仓库地址：[https://github.com/verygood2024/copy-on-demand](https://github.com/verygood2024/copy-on-demand)
