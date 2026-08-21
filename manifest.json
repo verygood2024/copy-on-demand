@@ -1,0 +1,9 @@
+{
+  "id": "copy-on-demand",
+  "name": "Copy On Demand",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "手动复制当前笔记到自定义文件夹，支持独立路径、差异比较和伪回收站。",
+  "author": "verygood2024",
+  "isDesktopOnly": true
+}
