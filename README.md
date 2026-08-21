@@ -1,6 +1,6 @@
 # Copy On Demand
 
-【English | [简体中文](./README_zh.md)】
+【English | [简体中文](https://github.com/verygood2024/copy-on-demand/blob/main/README_zh.md)】
 
 One-click copy the current file to its target path. Supports per-file target paths.
 

@@ -1,6 +1,6 @@
 # Copy On Demand
 
-【[English](./README.md) | 简体中文】
+【[English](https://github.com/verygood2024/copy-on-demand/blob/main/README.md) | 简体中文】
 
 一键将当前文件复制到对应目标路径。支持为每个文件单独设置路径。
 
