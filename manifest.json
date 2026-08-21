@@ -1,7 +1,7 @@
 {
   "id": "copy-on-demand",
   "name": "Copy On Demand",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "0.15.0",
   "description": "Copy the current note to a specified folder. Set a target path for each note individually, and compare differences before copying to avoid accidental overwrites.",
   "author": "verygood2024",
