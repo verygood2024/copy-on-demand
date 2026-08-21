@@ -3,7 +3,7 @@
   "name": "Copy On Demand",
   "version": "1.0.0",
   "minAppVersion": "0.15.0",
-  "description": "手动复制当前笔记到自定义文件夹，支持独立路径、差异比较和伪回收站。",
+  "description": "Copy the current note to a specified folder. Set a target path for each note individually, and compare differences before copying to avoid accidental overwrites.",
   "author": "verygood2024",
   "isDesktopOnly": true
 }

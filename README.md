@@ -1,27 +1,29 @@
 # Copy On Demand
 
-把当前笔记复制到指定文件夹。可单独设置每个笔记的目标路径，复制前对比差异，避免误覆盖。
+【English | [简体中文](./README_zh.md)】
 
-## 安装
+One-click copy the current file to its target path. Supports per-file target paths.
 
-把 `main.js` 和 `manifest.json` 放入 `.obsidian/plugins/copy-on-demand/`，启用插件。
+## Installation
 
-## 使用
+Place `main.js` and `manifest.json` into `.obsidian/plugins/copy-on-demand/`, then enable the plugin.
 
-- `Ctrl+Shift+C`：复制当前笔记
-- `Ctrl+Shift+D`：设置当前笔记的复制目标文件夹
+## Usage
 
-首次使用需要先设置目标文件夹（全局或当前笔记）。
+- `Ctrl+Shift+C`: Copy current note
+- `Ctrl+Shift+D`: Set target folder for current note
 
-## 设置
+First use requires setting a target folder (global or per-note).
 
-- **全局目标文件夹**：未单独设置路径的笔记默认复制到这里
-- **文件扩展名**：默认 `.md`，可改为 `.md,.txt` 等
-- **独立路径**：为单个笔记指定路径，修改路径时旧文件移入伪回收站
-- **伪回收站**：位于插件目录 `trash/`，左键预览，右键在文件管理器显示，可勾选永久删除
+## Settings
 
-## 注意
+- **Global target folder**: Notes without an individual path are copied here.
+- **File extensions**: Default `.md`, can be `.md,.txt` etc.
+- **Per-file paths**: Assign a custom path to a note. When changing a path, the old file is moved to the pseudo trash.
+- **Pseudo trash**: Located in plugin folder `trash/`. Left-click to preview, right-click to reveal in system file manager. Check to permanently delete.
 
-- 复制时目标已存在且内容不同，会弹出差异确认，选择是否覆盖
-- 修改独立路径后，旧文件进伪回收站而非直接删除
-- 快捷键冲突时在 Obsidian 设置里重新绑定
+## Notes
+
+- When changing a note's custom path, if the destination already contains a file with the same name, a diff confirmation appears before overwriting.
+- After changing a custom path, the old file goes to the pseudo trash instead of being deleted.
+- If shortcuts conflict, rebind them in Obsidian's settings.
